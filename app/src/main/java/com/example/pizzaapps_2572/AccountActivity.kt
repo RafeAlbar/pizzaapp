@@ -36,7 +36,7 @@ class AccountActivity : AppCompatActivity() {
         val dial = findViewById<CardView>(R.id.cardCall)
         dial.setOnClickListener {
             val waUri = Uri.parse(
-                "https://wa.me/6282142095190?text=Assalamualaikum%20Warahmatullahi%20Wabarakatuh%0A%0A%22Silahkan%20kirim%20pesan%20ini%20untuk%20mendapat%20balasan%22"
+                "https://wa.me/6282142095190?text=Assalamualaikum%20Warahmatullahi%20Wabarakatuh%0A%0A%22Saya%20mau%20pesan%22"
             )
             val waIntent = Intent(Intent.ACTION_VIEW, waUri)   // ← ACTION_VIEW, bukan ACTION_DIAL
             startActivity(waIntent)

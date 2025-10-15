@@ -12,8 +12,8 @@ import androidx.core.view.WindowInsetsCompat
 
 class LoginActivity : AppCompatActivity() {
     companion object{
-        var name = "Fulan"
-        var email = "fulan@gmail.com"
+        var name = "Albar"
+        var email = "albar@gmail.com"
         var password = "admin123"
         var level = "Admin"
     }
